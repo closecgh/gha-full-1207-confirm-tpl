@@ -1,0 +1,1 @@
+const fs=require('node:fs');if(fs.readFileSync('qa-1208-first','utf8')!=='one'||fs.readFileSync('qa-1208-marker','utf8')!=='one'||fs.existsSync('qa-1208-second')){process.exit(31)};console.log('GHA_QA_1208_one');
