@@ -1,1 +1,1 @@
-const fs=require('fs');if(JSON.parse(fs.readFileSync('package.json')).name!=='qa-site')process.exit(32);console.log('GHA_MONOREPO_1209_MONOA');fs.mkdirSync('dist',{recursive:true});fs.writeFileSync('dist/index.html','GHA_MONOREPO_1209_MONOA');
+const fs=require('fs');if(JSON.parse(fs.readFileSync('package.json')).name!=='qa-site')process.exit(32);console.log('GHA_MONOREPO_1209_MONOB');fs.mkdirSync('dist',{recursive:true});fs.writeFileSync('dist/index.html','GHA_MONOREPO_1209_MONOB');
