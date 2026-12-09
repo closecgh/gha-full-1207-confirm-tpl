@@ -1,1 +1,0 @@
-const fs=require('fs');if(fs.readFileSync('qa-1209-two','utf8')!=='two'||fs.existsSync('qa-1209-one'))process.exit(31);console.log('GHA_SNAPSHOT_1209_TWO');fs.mkdirSync('build',{recursive:true});fs.writeFileSync('build/index.html','GHA_SNAPSHOT_1209_TWO');
